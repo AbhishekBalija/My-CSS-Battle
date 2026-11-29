@@ -1145,6 +1145,19 @@
           "css"
         ],
         "code": "<style>*{margin:75 125 75;box-shadow:inset 4in 0;color:B1B34C;background:#222730;border-radius:1in var(--r,1in 0 1in);rotate:45deg;*{margin:55;box-shadow:0 30vw,0-30vw;--r:"
+      },
+      {
+        "id": "background-only-with-gradients",
+        "label": "Background only with gradients",
+        "score": 666.03,
+        "match": 100,
+        "characters": 189,
+        "timestamp": "2026-11-29T08:37:34.248Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>&{background:radial-gradient(1q,#B1B34C 5vw,#0000)-5ch/60vw,conic-gradient(from 45deg at 60px 60px,#0000 75%,#B1B34C 0)35vw 49vw,radial-gradient(1q,#222730 5vw,#B1B34C 0 75px,#222730",
+        "insight": "Its been many days since i did background only so here u go"
       }
     ],
     "bestApproachId": "nested-template-with-box-shadow-margin-positioni"
