@@ -1118,33 +1118,33 @@
     "id": "ldMDRGZ78mdN16SGyFSh",
     "name": "Daily Target — Nov 29, 2026",
     "type": "daily",
-    "score": 677.64,
+    "score": 680.66,
     "match": 100,
-    "characters": 172,
+    "characters": 168,
     "colors": [
       "#222730",
       "#B1B34C"
     ],
     "date": "2026-11-29",
-    "timestamp": "2026-11-29T08:26:12.026Z",
+    "timestamp": "2026-11-29T08:43:09.011Z",
     "tags": [
       "css"
     ],
     "url": "https://cssbattle.dev/play/ldMDRGZ78mdN16SGyFSh",
     "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_M0iuGEF.png?alt=media",
-    "code": "<style>*{margin:75 125 75;box-shadow:inset 4in 0;color:B1B34C;background:#222730;border-radius:1in var(--r,1in 0 1in);rotate:45deg;*{margin:55;box-shadow:0 30vw,0-30vw;--r:",
+    "code": "<style>*{margin:75 125 75;box-shadow:inset 4in 0;color:B1B34C;background:#222730;border-radius:1in var(--r,1in 0);rotate:45deg;*{margin:55;box-shadow:0 30vw,0-30vw;--r:",
     "approaches": [
       {
         "id": "nested-template-with-box-shadow-margin-positioni",
         "label": "Nested template with box-shadow + margin positioning",
-        "score": 677.64,
+        "score": 680.66,
         "match": 100,
-        "characters": 172,
-        "timestamp": "2026-11-29T08:26:12.026Z",
+        "characters": 168,
+        "timestamp": "2026-11-29T08:43:09.011Z",
         "tags": [
           "css"
         ],
-        "code": "<style>*{margin:75 125 75;box-shadow:inset 4in 0;color:B1B34C;background:#222730;border-radius:1in var(--r,1in 0 1in);rotate:45deg;*{margin:55;box-shadow:0 30vw,0-30vw;--r:"
+        "code": "<style>*{margin:75 125 75;box-shadow:inset 4in 0;color:B1B34C;background:#222730;border-radius:1in var(--r,1in 0);rotate:45deg;*{margin:55;box-shadow:0 30vw,0-30vw;--r:"
       },
       {
         "id": "background-only-with-gradients",
