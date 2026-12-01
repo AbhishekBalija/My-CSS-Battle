@@ -1,0 +1,38 @@
+[
+  {
+    "id": "47nRNMqhS0WnfqCHUX9W",
+    "name": "Daily Target — Dec 1, 2026",
+    "type": "daily",
+    "score": 736.25,
+    "match": 100,
+    "characters": 113,
+    "colors": [
+      "#B0BFDA",
+      "#DCD281",
+      "#323A6F"
+    ],
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T08:11:10.368Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/47nRNMqhS0WnfqCHUX9W",
+    "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_DEq2pGo.png?alt=media",
+    "code": "<style>&{margin:50 100;background:#B0BFDA;color:DCD281;box-shadow:inset -64q 0,inset -75pt 5ch#323A6F,inset 2in 0",
+    "approaches": [
+      {
+        "id": "nested-template-with-box-shadow",
+        "label": "Nested template with box-shadow",
+        "score": 736.25,
+        "match": 100,
+        "characters": 113,
+        "timestamp": "2026-12-01T08:11:10.368Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>&{margin:50 100;background:#B0BFDA;color:DCD281;box-shadow:inset -64q 0,inset -75pt 5ch#323A6F,inset 2in 0"
+      }
+    ],
+    "bestApproachId": "nested-template-with-box-shadow"
+  }
+]
