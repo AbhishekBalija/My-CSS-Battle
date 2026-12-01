@@ -31,6 +31,18 @@
           "css"
         ],
         "code": "<style>&{margin:50 100;background:#B0BFDA;color:DCD281;box-shadow:inset -64q 0,inset -75pt 5ch#323A6F,inset 2in 0"
+      },
+      {
+        "id": "nested-template-with-border-box-shadow",
+        "label": "Nested template with border + box-shadow",
+        "score": 713.68,
+        "match": 100,
+        "characters": 132,
+        "timestamp": "2026-12-01T08:17:47.992Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>&{background:#B0BFDA;margin:50 40%50 100;border:solid#323A6F;border-width:40 40 0 0;color:DCD281;box-shadow:64q 0,inset 3in 0"
       }
     ],
     "bestApproachId": "nested-template-with-box-shadow"
