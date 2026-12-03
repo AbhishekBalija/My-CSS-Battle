@@ -127,6 +127,18 @@
           "css"
         ],
         "code": "<style>&{border:10px solid#DB5EAD}*{margin:55 105;background:#492FB0;border-radius:0 0 0 50vh;corner-shape:notch;*{margin:0 0 10 10;background:#fff"
+      },
+      {
+        "id": "nested-template-with-box-shadow-corner-shape",
+        "label": "Nested template with box-shadow + corner-shape",
+        "score": 684.6,
+        "match": 100,
+        "characters": 163,
+        "timestamp": "2026-12-03T08:30:20.814Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>&{margin:65 115 75 125;background:#492FB0;border-radius:0 0 0 50vh;corner-shape:notch;box-shadow:inset 2in 0#fff,-5px 5px 0 5px#492FB0,-5px 5px 0 5vh#DB5EAD"
       }
     ],
     "bestApproachId": "nested-template-with-border-corner-shape"
