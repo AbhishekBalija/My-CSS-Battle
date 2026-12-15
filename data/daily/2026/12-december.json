@@ -572,5 +572,40 @@
       }
     ],
     "bestApproachId": "nested-template-with-gradients-border-radius"
+  },
+  {
+    "id": "zzgLSR0FrFOMci3O2JyT",
+    "name": "Daily Target — Dec 15, 2026",
+    "type": "daily",
+    "score": 633.24,
+    "match": 100,
+    "characters": 261,
+    "colors": [
+      "#668884",
+      "#E3D696"
+    ],
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T15:13:40.825Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/zzgLSR0FrFOMci3O2JyT",
+    "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_gzyyBGX.png?alt=media",
+    "code": "<style>*{margin:40 30;background:#668884;border-block:53q solid#E3D696;color:#668884;box-shadow:var(--s,inset 30vw 0,inset -30vw 0);*{margin:10 60;border-width:20;rotate:90deg;--s:;background:radial-gradient(1q,#0000 5vw,#E3D696)50%50%/63q 25vw no-repeat#668884",
+    "approaches": [
+      {
+        "id": "nested-template-with-gradients-border",
+        "label": "Nested template with gradients + border",
+        "score": 633.24,
+        "match": 100,
+        "characters": 261,
+        "timestamp": "2026-12-15T15:13:40.825Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>*{margin:40 30;background:#668884;border-block:53q solid#E3D696;color:#668884;box-shadow:var(--s,inset 30vw 0,inset -30vw 0);*{margin:10 60;border-width:20;rotate:90deg;--s:;background:radial-gradient(1q,#0000 5vw,#E3D696)50%50%/63q 25vw no-repeat#668884"
+      }
+    ],
+    "bestApproachId": "nested-template-with-gradients-border"
   }
 ]
