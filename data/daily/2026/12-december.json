@@ -639,6 +639,19 @@
           "css"
         ],
         "code": "<style>&{background:radial-gradient(1q,#D9D9D9 32q,#2F2F2F)-10px/35vw;*{margin:28%327 157 45;color:D9D9D9;rotate:45deg;box-shadow:inset 2in 0,139q -73q,66vh -66vh"
+      },
+      {
+        "id": "multiple-elements-with-flex-scale",
+        "label": "Multiple elements with flex + scale",
+        "score": 658.89,
+        "match": 100,
+        "characters": 201,
+        "timestamp": "2026-12-16T08:20:35.921Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<p x><p><p x><style>body{background:#2F2F2F;display:flex;justify-content:space-evenly;align-items:center;gap:58px}p{height:60;width:60;background:#D9D9D9;border-radius:50%50%0;rotate:45deg}[x]{scale:-1",
+        "insight": "Wanted to try flex since I don't do much of it since its more chars but its fine for this I guess"
       }
     ],
     "bestApproachId": "nested-template-with-gradients-box-shadow"
