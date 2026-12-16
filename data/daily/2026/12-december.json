@@ -652,6 +652,18 @@
         ],
         "code": "<p x><p><p x><style>body{background:#2F2F2F;display:flex;justify-content:space-evenly;align-items:center;gap:58px}p{height:60;width:60;background:#D9D9D9;border-radius:50%50%0;rotate:45deg}[x]{scale:-1",
         "insight": "Wanted to try flex since I don't do much of it since its more chars but its fine for this I guess"
+      },
+      {
+        "id": "multiple-elements-with-margin-positioning",
+        "label": "Multiple elements with margin positioning",
+        "score": 681.43,
+        "match": 100,
+        "characters": 167,
+        "timestamp": "2026-12-16T08:23:53.257Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<p><p><p><style>&{background:#2F2F2F}p{margin:120 162-180;height:60;background:#D9D9D9;border-radius:50%50%0;rotate:45deg;+p{translate:35vw;scale:-1;+p{translate:-35vw"
       }
     ],
     "bestApproachId": "nested-template-with-gradients-box-shadow"
