@@ -743,22 +743,22 @@
     "id": "SetshEyL8mHVkV0XsYb0",
     "name": "Daily Target — Dec 19, 2026",
     "type": "daily",
-    "score": 683.8,
+    "score": 693.06,
     "match": 100,
-    "characters": 164,
+    "characters": 153,
     "colors": [
       "#BCE48C",
       "#6E983A",
       "#3A501E"
     ],
     "date": "2026-12-19",
-    "timestamp": "2026-12-19T07:29:36.428Z",
+    "timestamp": "2026-12-19T14:13:25.999Z",
     "tags": [
       "css"
     ],
     "url": "https://cssbattle.dev/play/SetshEyL8mHVkV0XsYb0",
     "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_XUx2h73.png?alt=media",
-    "code": "<style>&{margin:60 110;background:#BCE48C;border:5vw solid#3A501E;box-shadow:0 0 0 5vw#6E983A;*{margin:0-40;background:linear-gradient(#BCE48C 32q,#0000 0)0 0/1%58q",
+    "code": "<style>&{margin:80 130;background:#BCE48C;color:BCE48C;box-shadow:0 0 0 5vw#3A501E,0 0 0 5ch#6E983A;*{margin:0-40 110;box-shadow:inset 3in 0,0 58q,0 116q",
     "approaches": [
       {
         "id": "nested-template-with-gradients-border",
@@ -771,8 +771,20 @@
           "css"
         ],
         "code": "<style>&{margin:60 110;background:#BCE48C;border:5vw solid#3A501E;box-shadow:0 0 0 5vw#6E983A;*{margin:0-40;background:linear-gradient(#BCE48C 32q,#0000 0)0 0/1%58q"
+      },
+      {
+        "id": "nested-template-with-box-shadow-margin-positioni",
+        "label": "Nested template with box-shadow + margin positioning",
+        "score": 693.06,
+        "match": 100,
+        "characters": 153,
+        "timestamp": "2026-12-19T14:13:25.999Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>&{margin:80 130;background:#BCE48C;color:BCE48C;box-shadow:0 0 0 5vw#3A501E,0 0 0 5ch#6E983A;*{margin:0-40 110;box-shadow:inset 3in 0,0 58q,0 116q"
       }
     ],
-    "bestApproachId": "nested-template-with-gradients-border"
+    "bestApproachId": "nested-template-with-box-shadow-margin-positioni"
   }
 ]
