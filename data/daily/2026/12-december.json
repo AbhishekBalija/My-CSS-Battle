@@ -963,6 +963,19 @@
           "css"
         ],
         "code": "<p><p><p><style>&{background:#F3E8D6}p{margin:-6 132-64;height:90;border:var(--c,#E9C46A)solid;border-width:0 30 30 0;rotate:45deg;+p{--c:#2A9D8F;+p{--c:#264653"
+      },
+      {
+        "id": "multiple-elements-with-attr-margin-positioning",
+        "label": "Multiple elements with attr() + margin positioning",
+        "score": 681.43,
+        "match": 100,
+        "characters": 167,
+        "timestamp": "2026-12-24T08:24:16.097Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<p><p c=\"#2A9D8F\"><p c=\"#264653\"><style>&{background:#F3E8D6}p{margin:-6 132-64;height:90;border:attr(c type(<color>),#E9C46A)solid;border-width:0 30 30 0;rotate:45deg",
+        "insight": "Would've been shorter if we didn't have to specify the color type in attr()"
       }
     ],
     "bestApproachId": "multiple-elements-with-border-margin-positioning"
