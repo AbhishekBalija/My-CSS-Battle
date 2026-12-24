@@ -929,5 +929,42 @@
       }
     ],
     "bestApproachId": "nested-template-with-box-shadows"
+  },
+  {
+    "id": "FgOn6qX9z79aYG9yOBTI",
+    "name": "Daily Target — Dec 24, 2026",
+    "type": "daily",
+    "score": 687.05,
+    "match": 100,
+    "characters": 160,
+    "colors": [
+      "#F3E8D6",
+      "#E9C46A",
+      "#2A9D8F",
+      "#264653"
+    ],
+    "date": "2026-12-24",
+    "timestamp": "2026-12-24T08:16:32.628Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/FgOn6qX9z79aYG9yOBTI",
+    "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_3cIdkRz.png?alt=media",
+    "code": "<p><p><p><style>&{background:#F3E8D6}p{margin:-6 132-64;height:90;border:var(--c,#E9C46A)solid;border-width:0 30 30 0;rotate:45deg;+p{--c:#2A9D8F;+p{--c:#264653",
+    "approaches": [
+      {
+        "id": "multiple-elements-with-border-margin-positioning",
+        "label": "Multiple elements with border + margin positioning",
+        "score": 687.05,
+        "match": 100,
+        "characters": 160,
+        "timestamp": "2026-12-24T08:16:32.628Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<p><p><p><style>&{background:#F3E8D6}p{margin:-6 132-64;height:90;border:var(--c,#E9C46A)solid;border-width:0 30 30 0;rotate:45deg;+p{--c:#2A9D8F;+p{--c:#264653"
+      }
+    ],
+    "bestApproachId": "multiple-elements-with-border-margin-positioning"
   }
 ]
