@@ -979,5 +979,41 @@
       }
     ],
     "bestApproachId": "multiple-elements-with-border-margin-positioning"
+  },
+  {
+    "id": "Mfl2Jt5uhqkoqAjhU99x",
+    "name": "Daily Target — Dec 25, 2026",
+    "type": "daily",
+    "score": 701.39,
+    "match": 100,
+    "characters": 144,
+    "colors": [
+      "#DCE8E4",
+      "#2B3A67",
+      "#E94F37"
+    ],
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25T08:30:24.869Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/Mfl2Jt5uhqkoqAjhU99x",
+    "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_Xg6LRAZ.png?alt=media",
+    "code": "<style>&{background:radial-gradient(1q,#2B3A67 5vw,#DCE8E4 0 53q,#0000 0 110px,#DCE8E4),repeating-conic-gradient(#2B3A67 0 45deg,#E94F37 0 90deg",
+    "approaches": [
+      {
+        "id": "background-only-with-gradients",
+        "label": "Background only with gradients",
+        "score": 701.39,
+        "match": 100,
+        "characters": 144,
+        "timestamp": "2026-12-25T08:30:24.869Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>&{background:radial-gradient(1q,#2B3A67 5vw,#DCE8E4 0 53q,#0000 0 110px,#DCE8E4),repeating-conic-gradient(#2B3A67 0 45deg,#E94F37 0 90deg"
+      }
+    ],
+    "bestApproachId": "background-only-with-gradients"
   }
 ]
