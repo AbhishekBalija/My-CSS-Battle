@@ -1052,14 +1052,14 @@
       {
         "id": "nested-template-with-border-box-shadow",
         "label": "Nested template with border + box-shadow",
-        "score": 676.91,
+        "score": 677.64,
         "match": 100,
-        "characters": 173,
-        "timestamp": "2026-12-26T08:23:50.552Z",
+        "characters": 172,
+        "timestamp": "2026-12-26T08:27:15.887Z",
         "tags": [
           "css"
         ],
-        "code": "<style>&{margin:60 110;background:#DCE8F2;border:7vw solid;border-color:1D3557#E63976#E63976#1D3557;*{margin:27;background:#1D3557;box-shadow:79q -79q#DCE8F2,-79q 79q#DCE8F2"
+        "code": "<style>&{margin:60 110;background:#DCE8F2;border:7vw solid;border-color:1D3557#E63976#E63976#1D3557;*{margin:27;background:#1D3557;box-shadow:79q -79q,-79q 79q;color:DCE8F2"
       }
     ],
     "bestApproachId": "nested-template-with-box-shadows"
