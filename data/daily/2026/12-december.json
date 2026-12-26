@@ -1015,5 +1015,41 @@
       }
     ],
     "bestApproachId": "background-only-with-gradients"
+  },
+  {
+    "id": "dSdIrfe4V4DveRxjhZdM",
+    "name": "Daily Target — Dec 26, 2026",
+    "type": "daily",
+    "score": 707.36,
+    "match": 100,
+    "characters": 138,
+    "colors": [
+      "#DCE8F2",
+      "#1D3557",
+      "#E63976"
+    ],
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T08:20:52.088Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/dSdIrfe4V4DveRxjhZdM",
+    "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_kDoaeXz.png?alt=media",
+    "code": "<style>&{background:#DCE8F2;*{margin:115 165;color:1D3557;box-shadow:inset 2in 0,0 0 0 9vh#DCE8f2,25px 25px 0 32q#E63976,-25px -25px 0 32q",
+    "approaches": [
+      {
+        "id": "nested-template-with-box-shadows",
+        "label": "Nested template with box-shadows",
+        "score": 707.36,
+        "match": 100,
+        "characters": 138,
+        "timestamp": "2026-12-26T08:20:52.088Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<style>&{background:#DCE8F2;*{margin:115 165;color:1D3557;box-shadow:inset 2in 0,0 0 0 9vh#DCE8f2,25px 25px 0 32q#E63976,-25px -25px 0 32q"
+      }
+    ],
+    "bestApproachId": "nested-template-with-box-shadows"
   }
 ]
