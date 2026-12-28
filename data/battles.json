@@ -3056,5 +3056,41 @@
     "url": "https://cssbattle.dev/play/269",
     "targetImage": "https://cssbattle.dev/targets/269.png",
     "code": "<p><p><style>&{--g:conic-gradient(at 5vw 25vw,#0000 75%,#394257 0);background:var(--g)74q 25vw/60vw,var(--g)180q 25vw,var(--g)70vh 25vw #668884}p{margin:35 202-265 102;height:230;background:radial-gradient(20q 23q at 130px,#0000 90px,#EED9D9);+p{translate:25vw;scale:-1"
+  },
+  {
+    "id": "270",
+    "name": "Snowflake",
+    "type": "battle",
+    "battleNumber": 270,
+    "score": 621.44,
+    "match": 100,
+    "characters": 307,
+    "colors": [
+      "#023E8A",
+      "#CAF0F8"
+    ],
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T08:55:17.713Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/270",
+    "targetImage": "https://cssbattle.dev/targets/270.png",
+    "code": "<p><p><p><img><style>&{background:#023E8A}p{margin:140 90-160;height:20;background:#CAF0F8;rotate:calc(sibling-index()*60deg)}img{margin:-5 87;height:30;width:30;border-radius:1in;color:CAF0F8;outline:5vh solid;box-shadow:inset 2in 0#023E8A,95px 0,-95px 0,47.5px -82px,-47.5px -82px,-47.5px 82px,47.5px 82px",
+    "approaches": [
+      {
+        "id": "multiple-elements-with-sibling-index-box-shadow",
+        "label": "Multiple elements with sibling-index + box-shadow",
+        "score": 621.44,
+        "match": 100,
+        "characters": 307,
+        "timestamp": "2026-12-28T08:55:17.713Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<p><p><p><img><style>&{background:#023E8A}p{margin:140 90-160;height:20;background:#CAF0F8;rotate:calc(sibling-index()*60deg)}img{margin:-5 87;height:30;width:30;border-radius:1in;color:CAF0F8;outline:5vh solid;box-shadow:inset 2in 0#023E8A,95px 0,-95px 0,47.5px -82px,-47.5px -82px,-47.5px 82px,47.5px 82px"
+      }
+    ],
+    "bestApproachId": "multiple-elements-with-sibling-index-box-shadow"
   }
 ]
