@@ -3092,5 +3092,42 @@
       }
     ],
     "bestApproachId": "multiple-elements-with-sibling-index-box-shadow"
+  },
+  {
+    "id": "271",
+    "name": "Christmas Stocking",
+    "type": "battle",
+    "battleNumber": 271,
+    "score": 611.76,
+    "match": 100,
+    "characters": 370,
+    "colors": [
+      "#AACEBF",
+      "#C93D47",
+      "#F8F9FA"
+    ],
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T09:15:47.592Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/271",
+    "targetImage": "https://cssbattle.dev/targets/271.png",
+    "code": "<p x><p y><p x z><style>&{background:radial-gradient(1q at left,#F8F9FA 45px,#AACEBF)65vw 65px}[x]{margin:80 132 0 102;height:90;border:solid#C93D47;border-width:0 0 90 100;border-radius:0 0 0 53q}[y]{background:#F8F9FA;margin:-220 167 0 87;height:40;border-radius:10px}[z]{height:35;width:35;border-color:#F8F9FA;border-width:10 10 0 0;rotate:-45deg;translate:9vh -78px",
+    "approaches": [
+      {
+        "id": "multiple-elements-with-gradients-margin-position",
+        "label": "Multiple elements with gradients + margin positioning",
+        "score": 611.76,
+        "match": 100,
+        "characters": 370,
+        "timestamp": "2026-12-28T09:15:47.592Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<p x><p y><p x z><style>&{background:radial-gradient(1q at left,#F8F9FA 45px,#AACEBF)65vw 65px}[x]{margin:80 132 0 102;height:90;border:solid#C93D47;border-width:0 0 90 100;border-radius:0 0 0 53q}[y]{background:#F8F9FA;margin:-220 167 0 87;height:40;border-radius:10px}[z]{height:35;width:35;border-color:#F8F9FA;border-width:10 10 0 0;rotate:-45deg;translate:9vh -78px"
+      }
+    ],
+    "bestApproachId": "multiple-elements-with-gradients-margin-position"
   }
 ]
