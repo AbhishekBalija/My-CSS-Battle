@@ -1222,5 +1222,41 @@
       }
     ],
     "bestApproachId": "background-only-with-gradients"
+  },
+  {
+    "id": "cF2b9lCyA39qeFMY80Bo",
+    "name": "Daily Target — Dec 31, 2026",
+    "type": "daily",
+    "score": 657.23,
+    "match": 100,
+    "characters": 204,
+    "colors": [
+      "#FBE8E0",
+      "#E0477D",
+      "#3B2C85"
+    ],
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T09:32:27.979Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/cF2b9lCyA39qeFMY80Bo",
+    "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_Cb39TaT.png?alt=media",
+    "code": "<p><p><style>&{background:#FBE8E0}p+p{translate:35vw;scale:-1;--c:#E0477D 22px,#3B2C85}p{margin:90 202-210 62;height:120;border-radius:50%0 50%50%;background:radial-gradient(var(--c,#3B2C85 22px,#E0477D)0",
+    "approaches": [
+      {
+        "id": "multiple-elements-with-gradients-margin-position",
+        "label": "Multiple elements with gradients + margin positioning",
+        "score": 657.23,
+        "match": 100,
+        "characters": 204,
+        "timestamp": "2026-12-31T09:32:27.979Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<p><p><style>&{background:#FBE8E0}p+p{translate:35vw;scale:-1;--c:#E0477D 22px,#3B2C85}p{margin:90 202-210 62;height:120;border-radius:50%0 50%50%;background:radial-gradient(var(--c,#3B2C85 22px,#E0477D)0"
+      }
+    ],
+    "bestApproachId": "multiple-elements-with-gradients-margin-position"
   }
 ]
