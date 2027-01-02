@@ -34,5 +34,41 @@
       }
     ],
     "bestApproachId": "single-element-with-gradient-margin-positioning"
+  },
+  {
+    "id": "FUOEnRE8UCmLcD6GLlAn",
+    "name": "Daily Target — Jan 2, 2027",
+    "type": "daily",
+    "score": 632.93,
+    "match": 100,
+    "characters": 262,
+    "colors": [
+      "#171A1D",
+      "#16C4AC",
+      "#FFE14D"
+    ],
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T08:31:37.312Z",
+    "tags": [
+      "css"
+    ],
+    "url": "https://cssbattle.dev/play/FUOEnRE8UCmLcD6GLlAn",
+    "targetImage": "https://firebasestorage.googleapis.com/v0/b/cssbattleapp.appspot.com/o/user%2Fe6YbeBahWNPT7VpE2rE2p85byxa2%2Ftargets%2Ftarget_OXl7jyN.png?alt=media",
+    "code": "<dt><p><dt><p><style>&{background:#171A1D}dt{margin:44 144-112 88;height:100;color:16C4AC;border:5ch solid;border-bottom:0;border-radius:1in 1in 0 0;+dt{scale:-1;color:FFE14D;translate:7ch}}p{margin:76 72 0-40;border:5vw solid;border-radius:1in;box-shadow:28vw 0",
+    "approaches": [
+      {
+        "id": "multiple-elements-with-margin-positioning-box-sh",
+        "label": "Multiple elements with margin positioning + box-shadow",
+        "score": 632.93,
+        "match": 100,
+        "characters": 262,
+        "timestamp": "2027-01-02T08:31:37.312Z",
+        "tags": [
+          "css"
+        ],
+        "code": "<dt><p><dt><p><style>&{background:#171A1D}dt{margin:44 144-112 88;height:100;color:16C4AC;border:5ch solid;border-bottom:0;border-radius:1in 1in 0 0;+dt{scale:-1;color:FFE14D;translate:7ch}}p{margin:76 72 0-40;border:5vw solid;border-radius:1in;box-shadow:28vw 0"
+      }
+    ],
+    "bestApproachId": "multiple-elements-with-margin-positioning-box-sh"
   }
 ]
